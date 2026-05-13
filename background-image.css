@@ -1,0 +1,21 @@
+body{
+    background-image: url(image/images.webp);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-attachment: fixed;
+   background-size: cover;
+
+}
+p{
+    color: grey;
+    font-family: Arial;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 300;
+}
+
+div{
+    align-items: center;
+    align-content: center;
+    margin-left: 40%;
+}

@@ -1,0 +1,38 @@
+a:link{
+    font-size: larger;
+    color: cyan;
+}
+a:hover{
+    font-size: 30px;
+    color: rgb(5, 68, 68);
+}
+
+a:active{
+    color: red;
+}
+
+a:visited{
+    color:green;
+}
+
+li:hover{
+    color: cyan;
+}
+li:not(:hover){
+    color: tomato;
+}
+
+li:nth-child(2n)
+{
+    color: black;
+}
+
+#greeting p{
+    color: cyan;
+    background-color: rgb(192, 54, 54);
+    display: none;
+
+}
+#greeting:hover p{
+    display: block;
+}

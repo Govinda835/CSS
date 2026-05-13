@@ -1,0 +1,19 @@
+body{
+    color: aquamarine;
+}
+
+#p1{
+    color: red;
+}
+
+#p2{
+    color: rgb(89, 0, 255);
+}
+
+#p3{
+    color: cadetblue;
+}
+
+.name{
+    color: aquamarine;
+}
